@@ -474,6 +474,4 @@ Output:
 Result:
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
-Screenshot 2026-05-10 201641
-Result:
-Thus, the program was implemented and executed successfully, and the required output was obtained.
+
